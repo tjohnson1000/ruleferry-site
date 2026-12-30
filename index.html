@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RuleFerry: prove your firewall migration worked before you push it</title>
+<title>RuleFerry: review every converted firewall rule before you push it</title>
 <meta name="description" content="Firewall policy migration between Cisco ASA, FTD, Palo Alto, FortiGate, Juniper SRX and Check Point, with a rule-by-rule report and lab-tested push scripts. Runs in your browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -33,7 +33,7 @@ a{color:#5eead4}a:hover{color:#99f6e4}
 <section style="display: flex; flex-wrap: wrap; gap: 48px; align-items: center; padding: 72px 0 96px">
 <div style="flex: 1 1 460px; min-width: 0">
 <p style="margin: 0 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: 0.08em; color: #5eead4">FIREWALL POLICY MIGRATION · BETA</p>
-<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1.08">Prove your firewall migration worked before you push it.</h1>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 56px; line-height: 1.08">Review every converted firewall rule before you push it.</h1>
 <p style="margin: 24px 0 0; font-size: 19px; line-height: 1.55; color: #b6c2cf">Every rule is marked Clean, Review or Manual, with a migration report you can hand to a change board. Converted policy has passed allowed and blocked traffic tests on real PAN-OS, FortiGate and FTD devices.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px">
 <a href="mailto:hello@ruleferry.com?subject=RuleFerry%20walkthrough" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 8px; background: #5eead4; color: #0f1419; font-weight: 600; text-decoration: none">Book a 20-minute walkthrough</a>
@@ -96,15 +96,15 @@ a{color:#5eead4}a:hover{color:#99f6e4}
 <div style="overflow-x: auto; border: 1px solid #263240; border-radius: 12px">
 <table style="width: 100%; min-width: 720px; border-collapse: collapse; font-size: 15px">
 <thead><tr style="background: #161d24; text-align: left">
-<th style="padding: 14px 16px">Target</th><th style="padding: 14px 16px">Policy and NAT</th><th style="padding: 14px 16px">Site-to-site VPN</th><th style="padding: 14px 16px">Push method</th><th style="padding: 14px 16px">Tested on a real device</th>
+<th style="padding: 14px 16px">Target</th><th style="padding: 14px 16px">Policy and NAT</th><th style="padding: 14px 16px">Site-to-site VPN</th><th style="padding: 14px 16px">Push method</th><th style="padding: 14px 16px">Policy and NAT tested on a real device</th>
 </tr></thead>
 <tbody>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Palo Alto PAN-OS</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Fortinet FortiOS</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Cisco FTD (FMC)</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">FMC API script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Cisco ASA</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Juniper SRX</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
-<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Check Point R80+</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px">Management API script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Palo Alto PAN-OS</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Fortinet FortiOS</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Cisco FTD (FMC)</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">FMC API script</td><td style="padding: 14px 16px; color: #99f6e4">Yes, from ASA</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Cisco ASA</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Juniper SRX</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">SSH script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
+<tr style="border-top: 1px solid #263240"><td style="padding: 14px 16px">Check Point R80+</td><td style="padding: 14px 16px">Yes</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td><td style="padding: 14px 16px">Management API script</td><td style="padding: 14px 16px; color: #fcd34d">Beta</td></tr>
 </tbody>
 </table>
 </div>
@@ -112,7 +112,7 @@ a{color:#5eead4}a:hover{color:#99f6e4}
 
 <section id="proof" style="padding: 64px 0; border-top: 1px solid #1f2a35">
 <h2 style="margin: 0 0 16px; font-family: 'Space Grotesk', sans-serif; font-size: 34px">Proof from the lab</h2>
-<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px; line-height: 1.6; color: #b6c2cf">The same ASA policy was migrated and pushed by script to a Palo Alto VM, a FortiGate VM (full policy, all 45 commands accepted) and an FTD managed by FMC 7.7. On each one, traffic behaved exactly as it did on the ASA.</p>
+<p style="margin: 0 0 28px; max-width: 760px; font-size: 18px; line-height: 1.6; color: #b6c2cf">The same ASA policy was migrated and pushed by script to a Palo Alto VM, a FortiGate VM (full policy, all 45 commands accepted) and an FTD managed by FMC 7.7. On each one, the same four ping tests passed, covering allowed and blocked traffic.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 32px">
 <div style="background: #161d24; border: 1px solid #263240; border-radius: 10px; padding: 18px"><p style="margin: 0 0 6px; color: #8b9bab; font-size: 13px">inside → internet</p><p style="margin: 0; font-weight: 600; color: #99f6e4">Allowed on all three</p></div>
 <div style="background: #161d24; border: 1px solid #263240; border-radius: 10px; padding: 18px"><p style="margin: 0 0 6px; color: #8b9bab; font-size: 13px">inside → DMZ</p><p style="margin: 0; font-weight: 600; color: #99f6e4">Allowed on all three</p></div>
@@ -136,7 +136,7 @@ Your browser can't play this video. <a href="demo-asa-to-fortigate.mp4" style="c
 </section>
 
 <footer style="padding: 32px 0 48px; border-top: 1px solid #1f2a35; font-size: 13px; line-height: 1.6; color: #8b9bab">
-<p style="margin: 0 0 8px">Output is lab-validated, not guaranteed for your network. Review every rule and test in a maintenance window before pushing to production. Platforms marked Beta have been checked against generated output but not yet on a live device.</p>
+<p style="margin: 0 0 8px">Output is lab-validated, not guaranteed for your network. Review every rule and test in a maintenance window before pushing to production. Anything marked Beta has been checked against generated output but not yet on a live device.</p>
 <p style="margin: 0">© 2026 RuleFerry, a product of 10Digit Solutions LLC ·<a href="mailto:hello@ruleferry.com" style="color: #8b9bab">hello@ruleferry.com</a></p>
 </footer>
 
